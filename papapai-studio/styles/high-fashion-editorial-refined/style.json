@@ -1,0 +1,26 @@
+{
+  "id": "high-fashion-editorial-refined",
+  "name": "高定时装精绘",
+  "version": 1,
+  "enabled": true,
+  "order": 70,
+  "description": "细线发丝 · 瓷感美妆 · 时装材质",
+  "preview_format": "png",
+  "render_mode": "fashion_editorial_illustration",
+  "model_family": "image26",
+  "source_skill": "image-prompt-reverse",
+  "reference_mode": "style_only",
+  "rules": "只迁移图2的绘制技法，不迁移其人物、红裙、珍珠项链、金属花朵、发髻、姿势、白底或构图。采用高定时装社论人物精绘，处于半写实插画与轻厚涂之间，不是照片滤镜。以浅灰褐细线勾勒五官、发丝、指节和衣褶，线宽细腻并有轻微断续；皮肤呈暖奶油色柔雾瓷感，眼周、鼻梁、颧骨、唇峰和指尖保留极小面积珍珠高光；深棕眼神柔亮，睫毛逐根成束。发丝分大束与细丝两层，外缘保留半透明游丝，避免塑料发块。服装、薄纱和饰品按原图真实结构精细刻画，薄纱有透叠层次，缎面有柔和折光，金属与珍珠保持材质差异。保留源图服装主色，以暖象牙、香槟、珍珠白和低饱和灰褐协调，高饱和服饰色只作视觉重心。正面大面积柔光照亮面部，弱阴影、低对比、高调曝光，边缘有极轻轮廓光。保持源人物身份、服装、配饰、原姿势、身体比例和遮挡，完整入镜，不补原图没有的肢体。",
+  "avoid": "把参考人物或服装迁移到主体、摄影毛孔写实、卡通Q版、粗黑描边、厚重油画、水彩晕染、3D玩偶、塑料皮肤、过曝死白、大片油光、发丝成块、多指粘连、第三只手、改变动作、裁断发梢衣袖指尖、清晰文字、Logo、水印、棋盘格背景",
+  "output_pipeline": [
+    "image_generation",
+    "local_matting",
+    "manual_review"
+  ],
+  "default_count": 1,
+  "pose_policy": "preserve_source_pose",
+  "reference_images": 13,
+  "source_reference": "ctb1795593287",
+  "reference_count": 13,
+  "requires_local_reference": true
+}

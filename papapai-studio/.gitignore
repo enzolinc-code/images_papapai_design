@@ -1,0 +1,12 @@
+/.env
+/config.json
+/.venv/
+/data/
+/out/
+/runs/
+/runtime/
+/成品/
+/live-delivery.json
+/styles/*/reference.png
+__pycache__/
+node_modules/

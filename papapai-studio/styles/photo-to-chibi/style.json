@@ -1,0 +1,23 @@
+{
+  "id": "photo-to-chibi",
+  "name": "照片转Q版",
+  "version": 1,
+  "enabled": true,
+  "order": 30,
+  "description": "动漫大头小身 · 清爽平涂",
+  "preview_format": "png",
+  "source_skill": "photo-to-chibi",
+  "render_mode": "big_head_standee",
+  "model_family": "image26",
+  "rules": "采用2.4–2.9头身，头部约占全身高度35%–42%，小躯干、短肢与小鞋。原人物发型轮廓、发色、服装类别及主色作为辨识依据；圆脸短下巴、几乎不可见的鼻子、清晰冰蓝色动漫大眼、简洁嘴形。浅冷灰细轮廓线，稀疏内部线，肤色淡桃色，平涂加一层赛璐璐阴影，头发归纳成大色块。",
+  "avoid": "真人毛孔、真实鼻梁建模、3D塑料光泽、水彩、粗黑轮廓、正常成人头身比例",
+  "output_pipeline": [
+    "image_generation",
+    "local_matting",
+    "manual_review"
+  ],
+  "default_count": 1,
+  "channel_policy": "fixed_channel_3",
+  "model": "gpt-image-2.6",
+  "requires_local_reference": false
+}

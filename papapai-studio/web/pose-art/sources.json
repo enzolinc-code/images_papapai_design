@@ -1,0 +1,99 @@
+{
+  "repository": "https://github.com/anhao/ai-pose-gallery-zh",
+  "usage": "noncommercial personal reference as confirmed by user",
+  "models_called": 8,
+  "ai_generated": {
+    "edge": {
+      "channel": "3",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "high",
+      "source_reference": "upper80v2_P020_front",
+      "prompt_file": "edge-prompt.txt"
+    },
+    "wave": {
+      "channel": "3",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "high",
+      "source_reference": "upper80v2_P020_front",
+      "prompt_file": "wave-prompt.txt"
+    },
+    "cross": {
+      "channel": "3",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "high",
+      "source_reference": "upper80v2_P020_front",
+      "prompt_file": "cross-prompt.txt"
+    },
+    "chin": {
+      "channel": "3",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "high",
+      "style_reference": "approved AI edge.png from first batch",
+      "prompt_file": "chin-prompt.txt"
+    },
+    "both": {
+      "channel": "3",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "high",
+      "style_reference": "approved AI edge.png from first batch",
+      "prompt_file": "both-prompt.txt"
+    },
+    "heart": {
+      "channel": "3",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "high",
+      "style_reference": "approved AI edge.png from first batch",
+      "prompt_file": "heart-prompt.txt"
+    },
+    "lean": {
+      "channel": "3",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "high",
+      "style_reference": "approved AI edge.png from first batch",
+      "prompt_file": "lean-prompt.txt"
+    },
+    "pillow": {
+      "channel": "3",
+      "model": "gpt-image-2",
+      "size": "1024x1024",
+      "quality": "high",
+      "style_reference": "approved AI edge.png from first batch",
+      "prompt_file": "pillow-prompt.txt"
+    }
+  },
+  "gallery_reference_history": {
+    "chin": {
+      "id": "upper80v2_P040_front",
+      "name": "单肘撑膝托腮",
+      "note": "参考单手托腮和另一手自然下垂。目标改为肘部搭边，不以膝盖承托。"
+    },
+    "both": {
+      "id": "upper80v2_P020_front",
+      "name": "双手捧脸",
+      "note": "参考左右手分别捧脸、前臂呈V形。目标为双肘放在同一水平边沿。"
+    },
+    "heart": {
+      "id": "upper80v2_P003_front",
+      "name": "脸侧手指比心",
+      "note": "仅参考脸侧比心手势。另一只手由扶腰改为前臂横搭、手腕自然垂落。"
+    },
+    "lean": {
+      "id": "full_single_P046_front",
+      "name": "侧坐·手扶脸颊",
+      "note": "参考歪头和手扶脸颊。仅取上半身，将另一前臂调整到低位搭边。"
+    },
+    "pillow": {
+      "id": "full_single_P058_diag",
+      "name": "俯卧·以臂枕头",
+      "note": "参考头部枕在前臂上的接触关系。仅取上半身，去掉腿部和躯干后段。"
+    }
+  },
+  "active_art_type": "eight AI-generated complete standee poses"
+}

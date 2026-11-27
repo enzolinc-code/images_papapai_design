@@ -1,0 +1,23 @@
+{
+  "id": "realistic-bobblehead",
+  "name": "真人大头公仔 Bobblehead",
+  "version": 1,
+  "enabled": true,
+  "order": 40,
+  "description": "真人五官 · 迷你身体",
+  "preview_format": "png",
+  "source_skill": "bobblehead-adapted",
+  "render_mode": "big_head_standee",
+  "model_family": "image26",
+  "rules": "采用2.4–2.9头身，头部约占全身高度35%–42%，真人大头配微缩成人身体。放大头部但保留原人物真实眼形、眼色、鼻形、嘴形、面部比例和肤色，不改成动漫脸。保留发型发色、服装类别及主色；细腻真人五官、自然皮肤明暗、精细头发与布料，整体呈精致写实收藏公仔效果。",
+  "avoid": "动漫大眼、扁平卡通、儿童脸、五官换人、常规成人比例、弹簧、玩具底座",
+  "output_pipeline": [
+    "image_generation",
+    "local_matting",
+    "manual_review"
+  ],
+  "default_count": 1,
+  "channel_policy": "fixed_channel_3",
+  "model": "gpt-image-2.6",
+  "requires_local_reference": false
+}

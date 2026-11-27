@@ -69,3 +69,7 @@ BiRefNet 项目和权重来自 ZhengPeng7/BiRefNet，MIT。PyMatting 来自 pyma
 ## 验证记录
 
 本包基于本机已实跑的 BiRefNet HR 2048×2048 + PyMatting 流程整理。模型文件以 model.json 里的 SHA-256 校验。新版脚本已在本机复用既有隔离依赖和校验后的模型端到端运行，并输出原尺寸 RGBA PNG，深浅底目视通过。首次安装器已检查命令入口和语法；完整新环境安装及另一台电脑运行仍待验证。本包不包含用户照片或密钥。
+
+## 明星立牌工作台
+
+[Windows 本地安装与通道配置](./papapai-studio/) · 当前版本 gallery-20261126-navigation。

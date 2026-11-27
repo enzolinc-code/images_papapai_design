@@ -1,0 +1,13 @@
+{
+  "port": 8796,
+  "endpoint": "",
+  "model": "gpt-image-2.6",
+  "channel4_endpoint": "",
+  "channel5_endpoint": "",
+  "channel4_model": "banana-2.1",
+  "channel5_model": "banana-2.1",
+  "banana_only": true,
+  "smart_dispatch_trial": true,
+  "timeout": 600,
+  "matting_runtime": "runtime/matting"
+}

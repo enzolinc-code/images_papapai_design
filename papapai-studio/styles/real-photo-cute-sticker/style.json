@@ -1,0 +1,23 @@
+{
+  "id": "real-photo-cute-sticker",
+  "name": "真人萌趣贴纸",
+  "version": 1,
+  "enabled": true,
+  "render_mode": "photographic_sticker",
+  "model_family": "banana",
+  "description": "真人质感 · 小鱼装饰 · 粉色腮红",
+  "preview_format": "png",
+  "reference_mode": "text_only",
+  "rules": "保留原人物真实五官比例、摄影肤质、自然发丝、服装和配饰纹理。只允许轻度俏皮萌化表情：自然微闭眼、轻微嘟嘴，不改人物辨识度。默认头顶两侧各一枚小鱼手绘装饰，粉色柔和腮红与少量短高光；装饰不遮五官。肩肘腕、左右手位置、每根可见手指弯曲及遮挡均按图1，不换原动作，不镜像，不拉伸肢体。",
+  "avoid": "全身卡通化、3D玩偶、半写实插画笔触、塑料皮肤、身份漂移、换衣服、手指畸形、裁断发饰衣袖或手指、抠图毛边、背景棋盘格、显示器场景、文字",
+  "output_pipeline": [
+    "image_generation",
+    "local_matting",
+    "manual_review"
+  ],
+  "default_count": 1,
+  "channel_policy": "compatible_banana",
+  "pose_policy": "preserve_source_pose",
+  "order": 10,
+  "requires_local_reference": false
+}
